@@ -11,7 +11,7 @@
 
 -----------------
 
-关于这块的代码，其实没有多少可借鉴性，另外由于年代久远，大都忘记了。（我今天试了一下不能正常运行）。  
+关于这块的代码，其实没有多少可借鉴性，另外由于年代久远，大都忘记了。（我今天试了一下不能正常运行了）。  
 鉴于好多人都找我要，贴出来以供参考：
 
 ```python
@@ -90,6 +90,8 @@ def tttt(line_name,xy,last_xy):
 
 reverse=['9号线','14号线西段','14号线东段','昌平线','房山线','s1线','燕房线','西郊线']
 
+# 关于这个line.html是啥？ 
+# - 不好意思，这个真忘记了。有可能是一条线路的svg
 with open('/Users/xx/Desktop/cc/bd_line/line.html','r')as f:
     html=f.read()
 
@@ -173,6 +175,7 @@ with open('/Users/xx/Desktop/cc/bd_line/final_data','w')as f:
     
 
 ```
+
 
 datetime_helper是我自己的时间处理包，下面是它的代码
 
